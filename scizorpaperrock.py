@@ -11,12 +11,10 @@ def play_spr():
             if player in choices:
                 break
             
-    
-               
+           
             
         
-            elif player=="nigger":
-                print("come on man thats racist")
+            
             elif player=="i choose you baby girl":
                 print("AIGHT BET")
             elif player=="henry":
@@ -26,10 +24,12 @@ def play_spr():
             elif player=="israel blast":
                 print("i press f to parry")
             elif player=="mao zedong":
-                print("can i crack?")
+                print("毛主席万岁")
             elif player=="junqian zhou":
-                print("你好 你係咪一個大黑人")
+                print("周俊謙真的是偉大的亞洲男性。")
                 return
+            elif player=="67":
+                print("YOHOHOHOHOHO 6767676767676767 shut up nobody likes you")
             else: 
                  print("schizier than yihzier choose an actual option")
     
