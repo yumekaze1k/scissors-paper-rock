@@ -15,21 +15,7 @@ def play_spr():
             
         
             
-            elif player=="i choose you baby girl":
-                print("AIGHT BET")
-            elif player=="henry":
-                print("henry aint doin shit")
-            elif player=="the big h":
-                print("oh shittings im coooked")
-            elif player=="israel blast":
-                print("i press f to parry")
-            elif player=="mao zedong":
-                print("毛主席万岁")
-            elif player=="junqian zhou":
-                print("周俊謙真的是偉大的亞洲男性。")
-                return
-            elif player=="67":
-                print("YOHOHOHOHOHO 6767676767676767 shut up nobody likes you")
+    
             else: 
                  print("schizier than yihzier choose an actual option")
     
